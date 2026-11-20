@@ -1,4 +1,4 @@
 .env
-
+data/processed/techno_clean_all.parquet
 # macOS system files
 .DS_Store
