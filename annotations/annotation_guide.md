@@ -71,7 +71,7 @@ Each save keeps the previous version as `annotator_<n>.csv.bak` (not committed).
 
 1. **Pilot first.** All three of us code the same 2 shared posts, then meet and compare.
    Write down every disagreement and the rule that settles it in §6 (Decision log).
-2. Code the remaining shared posts **independently**: don't discuss them until all three are done.
+2. Code the remaining shared po sts **independently**: don't discuss them until all three are done.
 3. Code your own posts.
 4. Fill in the columns in order. If `genre_relevant = 0`, leave the other code columns empty
    (except `notes` if useful).
