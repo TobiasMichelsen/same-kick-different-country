@@ -87,7 +87,7 @@ Every artist the unit names: DJs, producers, live acts, duos and collectives
 Reddit users. Code this **for every unit, even when `genre_relevant = 0`**: names in
 drama threads are useful too, e.g. for linking to Discogs.
 
-- Use the canonical spelling the tool suggests. Aliases map to the main name
+- Use the canonical spelling the tool suggests. Aliases map to the main name if you can
   (`Hawtin` → `Richie Hawtin`, `Plastikman` → `Richie Hawtin`).
 - Names not in the list: write them as in the text, keeping capitalisation.
 - The tool shows names it found in the text as dashed chips: click one to add it, or press
