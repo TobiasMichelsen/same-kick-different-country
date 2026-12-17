@@ -1,0 +1,161 @@
+unit_id,genre_relevant,genre_labels,boundary,criteria,stance,places,artists,notes
+p_1ug8h84,1,techno,contested,rhythm;sound;mood;authenticity,mixed,,DVS1,"Asks whether techno that subverts beyond rhythm/timing is ""still techno"". Quote: ""techno is by definition controlled chaos"". Commercial subgenres not named; also sound cues (vocals, cheesier texture)."
+c_otxucu7,0,,,,,,,Unsure: general advice to listen beyond electronic music; says nothing about what the music is.
+c_otxwukr,1,techno,none,sound;mood,positive,,,"""does a lot with so little"" / repetition; repetition could also be rhythm."
+c_otxxa4g,1,hard techno;rap;rnb;house;drum and bass;grime;country,none,authenticity,negative,,Luke Combs,Blames hard techno for commercialisation; Luke Combs named via a tribute act.
+c_otxx447,1,techno;edm;hard techno,exclude,authenticity;other,negative,,,"Excludes hard techno from techno, files it under EDM (""not techno imo""). other = track structure (build-up/drop). Stance coded for hard techno; positive toward ""true"" techno."
+c_oty3ko3,0,,,,,,,
+c_otxzrkh,1,techno,none,function;other,positive,,,"other = structure (""without drops or climaxes"", journey); function = 2h minimum set length."
+c_otxxrri,1,house;techno;soul;disco;funk;jazz,none,sound;reference;other,positive,,DVS1,"Stance coded for house (positive); techno mixed. other = stylistic flexibility of house. ""DV1 Wall Of Sound"" read as DVS1."
+c_otyjcpa,0,,,,,,,
+c_oty8vbq,1,techno,none,history,positive,,,"""not a subgenre"" is a status claim about techno, not a boundary around it; coded none."
+c_otxwpd9,0,,,,,,,
+c_otxzeu2,1,techno,none,authenticity;function,positive,,,"Commercialised ""crossover genres"" vs ""the true stuff""; not an explicit exclusion."
+c_otysjo4,1,techno;listening techno,none,sound;rhythm;mood;function;reference,positive,,Rrose;Stanislav Tolkachev,"Contains a long quote from Rrose (RA interview) on emergent sounds; ""listening techno"" vs body-focused club techno."
+c_otxyab7,0,,,,,,,Meta comment on the parent argument; nothing about the music itself.
+c_oty45sh,1,techno,none,authenticity;other,positive,,,"other = drop structure (""commercial drop"" vs slow change)."
+c_otyl6p6,1,techno;house,none,sound;history;mood;authenticity,positive,,,"303 as sound; house framed as ""confirmation and good vibes"" (negative-ish); best techno DJs ""aren't very big""."
+p_1rib8at,0,,,,,,Jeff Mills;Juan Atkins;Underground Resistance;Charlotte de Witte,"Unsure: about knowing artists/digging rather than what the music is. ""U. Resistance"" mapped to Underground Resistance."
+c_o86bnyj,0,,,,,,,
+c_o86gvsg,0,,,,,,,
+c_o86yyor,0,,,,,,,
+c_o86oz0e,1,,none,authenticity;reference,negative,,Jeff Mills;Juan Atkins;Underground Resistance;Charlotte de Witte,"Sarcasm: ranks Charlotte de Witte far below the pioneers; implicit exclusion from ""real"" techno but no genre named. Relevance borderline."
+c_o86hg70,0,,,,,,,Digging via labels on Discogs; no musical content.
+c_o86md6k,0,,,,,,,Advice on learning labels; mentions spectrum of genres without saying anything about them.
+c_o87p27v,0,,,,,,,
+c_o871jl6,0,,,,,,Jeff Mills;Charlotte de Witte,
+c_o88stgq,0,,,,,,,
+c_o86zp72,0,,,,,,,
+c_o876lsu,1,,none,reference;history,positive,italy,Matthew Herbert;Sieben;Regis;Function;Sandwell District;Basic Channel;James Ruskin;Donato Dozzy;Neel;Leo Annibaldi;Jeff Mills;CJ Bolland;Speedy J;Steve Rachmad;Maurizio;DJ Pete;Efdemin;Oscar Mulero;Exium;Christian Wünsch;Reeko;Luke Slater;Sleeparchive;DJ Rush;Mike Banks;Drexciya;Fanon Flowers;Radial;Bas Mooy;Head Front Panel;Frequency;Robert Hood,"Recommendation list. Aliases mapped (Wishmountain→Matthew Herbert, Sterac→Steve Rachmad, Architectural→Reeko, Planetary Assault Systems→Luke Slater); Substance kept as DJ Pete. Regis/Function are real artists here. Spelling Annibaldi kept as in text (usually Anibaldi)."
+c_o87oosc,0,,,,,,,
+c_o86xhm3,1,business techno,none,reference;sound;authenticity,positive,,Luke Slater;Dave Angel;Oliver Ho,"""business techno"" as used; remark that the discourse ""focuses so much on women""."
+c_o86zjzi,1,,none,history;reference,positive,,Dave Angel,Borderline relevance: judges an artist's peak period (92-96).
+c_o86e8f7,0,,,,,,,About DJs vs fans and how much each knows; no musical content.
+p_1uj42hd,1,techno;dark techno;peak time;underground;raw,none,history,neutral,america;germany,,"Criticises subgenre labelling in general rather than drawing a line; ""underground"" and ""raw"" included because they are used as category labels (doubt)."
+c_ounjsz4,1,techno,none,sound,neutral,,,
+c_ounjj4c,0,,,,,,,
+c_ounkk9o,0,,,,,,,Unsure: genre-as-expectation analogy (comedy vs horror); says nothing about the music.
+c_ounkgvd,1,techno;punk,none,history;authenticity,positive,,,"""a movement routed in punk origins - anti-establishment""."
+c_ounw1w8,0,,,,,,,
+c_ounkzd6,1,techno;industrial,none,sound,positive,,,"""don't like it hard""; sound vs mood unclear."
+c_ount83y,0,,,,,,,
+c_ouprm1w,1,detroit techno;techno,contested,history;place;authenticity,neutral,detroit;us;belgium;germany,,"Presents ""only Detroit is real"" vs parallel early subgenres elsewhere; settles as ""a matter of opinion""."
+c_ounz12z,0,,,,,,,
+c_ouoc84e,0,,,,,,,
+c_ouodtlh,0,,,,,,Jeff Mills,"About Mills and the listener; endorses ""not everything is techno"" only implicitly."
+c_ounrdtd,1,detroit techno;techno,contested,history;authenticity,neutral,detroit,Jeff Mills,"Describes the ""only real techno"" debate without taking a side."
+c_ouo2rz6,1,minimal;schranz,none,function;authenticity,neutral,,,"""What's real is up to you""."
+c_ouo8dz1,1,industrial;minimal,none,function,neutral,,,Separates industrial and minimal by party expectation; not a membership claim.
+c_ouporqf,1,techno,none,history;reference,positive,,Parliament;Kraftwerk,"Unattributed quote (usually credited to Derrick May): ""Parliament and Kraftwerk stuck in an elevator""."
+p_1qkkld3,1,techno;house;tech house;melodic techno;hard techno;schranz;abstract techno,none,sound;reference;authenticity,positive,usa,Kygo;Ben Klock,"""abstract techno"" as used (deep bass, subtle background sounds). usa = commercial music from the US."
+c_o17jlur,0,,,,,,The Prodigy;Underworld;Basement Jaxx;Daft Punk,Artist list only; arguably 1 (reference) as an entry route.
+c_o180fwu,0,,,,,,Len Faki,
+c_o17ihoa,1,detroit techno;uk techno,none,history;place;reference,positive,detroit;uk;belgium;netherlands,Underground Resistance;Drexciya;B12;Stasis;Nuron;CJ Bolland;Terrace,
+c_o17kwku,1,fidget house;techno,none,authenticity,positive,,Justice,"""eventually real techno"" implies earlier stops were not; not coded as exclusion. Ed Banger is a label."
+c_o17list,0,,,,,,Jeff Mills;Steve Rachmad;Billy Nasty;Dave Clarke,Artist list only; arguably 1 (reference/history).
+c_o17k94a,1,dub techno,include,reference;sound,positive,,Underworld,Classifies Underworld's Dubnobasswithmyheadman as dub techno.
+c_o17mh88,0,,,,,,The Prodigy;Underworld;Orbital;Dave Clarke;Carl Cox;Darren Emerson;Jeff Mills;Umek;Regis;Surgeon;Adam Beyer,"Artist list only. Beyer→Adam Beyer; ""the Swedish guys"" not coded."
+c_o19e904,0,,,,,,Moby,
+c_o17zotl,1,synthpop;electroclash;indietronica;new age,none,reference,positive,,Kraftwerk;Ricardo Villalobos,Borderline: personal route through genres; relevance unsure.
+c_o18zn4a,0,,,,,,,
+c_o193qan,1,house,none,mood,positive,,,"""a spiritual thing, a body thing, a soul thing"" (function also possible)."
+c_o17i8l6,1,techno;electronica,none,history,neutral,,Atomic Babies;Yves Deruyter;Jones & Stephenson,Historical: techno once a catch-all label for electronica; not coded as a boundary claim.
+c_o17lnrh,1,electronica;house;friendly techno;techno,none,reference;sound;authenticity,positive,france,N'to;Worakls;Joachim Pastor;Oliver Heldens;Solomun;Maceo Plex;Tale of Us;Laurent Garnier,"Tale of Us described as having become ""more melodic, more visuals driven""."
+c_o17ly52,1,techno;hard techno;schranz;tiktok techno,none,authenticity,negative,,,"""all the tiktok kinds of techno"" still called techno, so no exclusion coded."
+c_o17nagf,0,,,,,,,"Only agrees with parent (""Spot on"")."
+p_1reeb79,0,,,,,,Amelie Lens,
+c_o7bvml7,0,,,,,,,
+c_o7bwh15,0,,,,,,,
+c_o7c0tvf,0,,,,,,,
+c_o7c0fev,0,,,,,,,
+c_o7d26bk,0,,,,,,,
+c_o7c18cb,0,,,,,,,
+c_o7drjqh,0,,,,,,Amelie Lens;Rebekah;Diddy,"Diddy named only in the abuse context; included as a musician per ""every artist"" rule (doubt)."
+c_o7bzjd0,0,,,,,,,
+c_o7c9f0j,0,,,,,,Amelie Lens,Exhale/Fabric are an event and a club.
+c_o7c2ut8,0,,,,,,,
+c_o7bz3d7,0,,,,,,Odymel,
+c_o7c2elc,0,,,,,,,
+c_o7bvnt2,0,,,,,,,
+c_o7byklo,0,,,,,,,
+c_o7bxwkd,0,,,,,,,
+p_1u3pih7,0,,,,,,,"Video post, title only."
+c_or76bvt,0,,,,,,,
+c_or7cib2,0,,,,,,,
+c_or79lsu,0,,,,,,,
+c_or70my6,0,,,,,,,
+c_or70o0l,0,,,,,,,"About room acoustics, not the music."
+c_or7w8ny,0,,,,,,,
+c_or6y02v,0,,,,,,,
+c_or6yl2w,0,,,,,,,
+c_or74nm7,0,,,,,,,
+c_or71ydb,0,,,,,,,
+c_or6yvsl,0,,,,,,,
+c_or7ae13,0,,,,,,,
+c_or8c9xy,0,,,,,,,
+c_or9t888,0,,,,,,,Complaint about IDs behind paywalls.
+c_or70yuk,0,,,,,,,Room acoustics (standing waves).
+p_1u0eu2j,1,house;disco;melodic,none,tempo;function;mood;history;place;reference,positive,montreal;stereo,Rinzen;Danny Tenaglia;John Digweed;Radiohead;Cubicolor;Tiësto;Delerium;Eric Prydz,"""melodic"" as used (unclear whether melodic techno or house). Dallas/Toronto are travel only. ""true rave spirit of the 90s""."
+c_oqhomxm,0,,,,,,Radiohead;Kollektiv Turmstrasse;David August;Leon Vynehall;Edward Macfarlane;Disclosure;Four Tet;Burial;Bongbeck;Kalipo;Cubicolor;Robag Wruhme;Karmon;Parallel Dance Ensemble;Maxxi Soundsystem;Peter Pardeike;Love Over Entropy;Butch;C. Vogt;Guy Mantzur;Roy Rosenfeld;Solomun;Tom Bioly;Joep Mencke;Brian Cid;Pan-Pot;Stephan Bodzin;Marino Canal;&ME;Khen;Kasper Koman;Eagles & Butterflies;Tantum;JUNO (DE);Samm (BE);Red Axes;Konstantin Sibold;Serge Devant;Kaz James;Sian Evans;Cypherpunx;Sebastien Leger;Maceo Plex;Chantal;Patrice Bäumel;Jan Blomqvist;Ben Böhmer;Mike Griego;Estiva;Rinzen;Emil Toledo;Guy J;Booka Shade;8Kays;Guy Gerber;Christian Prommer;Johannes Brecht;Eitan Reiter;Tomaz;Filterheadz;Hot Since 82;Joe T Vannelli;Csilla;Echonomist;James Monro;John Monkman;Elax;Oliver Huntemann;Dubfire;Joseph Capriati;Woo York;Bart Skils;Pig&Dan;Marco Demark;Casey Barnes;deadmau5;Gregor Tresher;Lane 8;Oscar Rodriguez;Josh Wink;Truncate;Tony Romera;Crusy;Chris Lorenzo;Kah-Lo;NEMSIA;SAIINT;Roberto Capuano;Heiko Laux;Diego Hostettler;Nelly Furtado;Beswerda;Franky Rizardo;Sasha;Franky Wah;Extrawelt;Blawan;Raxon;Avision;Chris Lake;Sammy Virji;RoRo;Spiller;Sophie Ellis-Bextor;Delerium;Tiësto;OceanLab;Above & Beyond;Feral;Rene Wise;DVS1;Recondite;Kas:st;Michael Mayer;Priori;Âme;Mathias Kaden;Hiroshi Watanabe;Coldplay;Jon Hopkins;Halo Varga;Maya Jane Coles;Trance Wax;Chris Luno;London Grammar;Henrik Schwarz;CamelPhat;Cristoph;Max Milner;Huminal;Gai Barone;Matthew Dekay;Joris Voorn;Mind Against;Miguel Campbell;Eric Prydz,"Tracklist only (artists and remixers); no description of the music. Tiësto from ""DJ Tiësto""; Oscar Rodriguez [DR] kept without tag."
+c_oqhnrhp,0,,,,,,,
+c_oqhx2k4,1,,none,other,neutral,,,"Borderline: DJ style (""8-10 minute tracks"", ""long blends""); other = mixing style."
+c_oqjl92a,0,,,,,,,
+c_oqhvuo5,0,,,,,,,
+c_oqhvf2y,1,,none,function,positive,,Sasha;Franky Wah,"Judges one track (""underrated banger"")."
+c_oqhmqaq,0,,,,,,,
+c_oqhmz5o,1,techno,exclude,other,negative,,,Sarcastic: implies the set was not techno. other = judged from the set itself.
+c_oqholwa,0,,,,,,,Club praise only.
+c_oqi0z0j,1,,none,other,positive,,,Borderline: praises letting tracks play vs cramming tracks; other = mixing style.
+c_oqient2,0,,,,,,,
+c_oqhode2,0,,,,,,,
+c_oqi1f0t,0,,,,,,,
+c_oqitz8u,1,techno,include,reference,positive,,DVS1;Rene Wise,"Counters the ""no techno"" claim by pointing to DVS1 and Rene Wise tracks."
+c_oqho7r6,1,techno,include,reference,positive,,,"DJ says the set had ""a good amount of techno""."
+p_1x1ky2i,0,,,,,,DVS1,"Unsure: only ""great set""; rest is crowd behaviour and phones."
+c_peud2th,1,techno,none,mood;authenticity,positive,,DVS1,"""mental sets"" that ""Normies just cant hang""."
+c_peufqbp,0,,,,,,DVS1,Crowd turnout US vs Europe; nothing about the music.
+c_peuf9s7,0,,,,,,D. Dan,
+c_peugbz4,0,,,,,,DVS1,"Scene growth in the US; ""Wall of Sound Detroit"" is an event."
+c_peufc74,1,techno,none,authenticity;other,negative,,,"""Instagramification""; other = expecting ""big drops every 3 min""."
+c_peukzyv,1,,none,history;place,positive,us;uk;europe,Kevin Saunderson;Jeff Mills;Chez Damier,"US as ""birthplace of practically all dance music"". Damier→Chez Damier, Mills→Jeff Mills."
+c_peudpcw,0,,,,,,Joyhauser,"Scene turnout in Texas. ""Stijn and Joris"" (Joyhauser members) not coded separately."
+c_peuj2da,1,techno;house,exclude,authenticity;place;history,negative,us,John Summit,"Implicit: John Summit-style US mainstream is far from ""what techno is these days"". Also notes techno and house came from the US."
+c_peufzhz,0,,,,,,D. Dan,
+c_peumi1v,0,,,,,,,
+c_peuq6re,0,,,,,,,"DVS1 not named in this unit (""pack him out"")."
+c_pezcp41,0,,,,,,,"Borderline: crowd behaviour in Austin vs ""commercial mainstream"" DJs; contains a sweeping generalisation about straight white men."
+c_peujgjj,1,techno,exclude,authenticity,mixed,new york;miami;atlanta;la;detroit,,"""shit music ... masquerading as techno"" excluded; good techno scenes praised."
+c_peuh084,0,,,,,,,
+c_peuhpew,0,,,,,,,
+p_1ol6bfb,1,techno;hard techno,exclude,authenticity,negative,,,"Implicit: wants ""appreciation for proper techno again"" after ""tiktok djs""/hard techno. Stance coded for hard techno."
+c_nmft5rs,0,,,,,,,"Unsure: scene health and no-phone parties; ""Techno has been here for decades"" could be history."
+c_nmfrmw7,1,techno,exclude,authenticity,negative,,,"""stop looking at these mainstream shitshows as 'techno'"". Positive toward the real scene."
+c_nmgoga6,1,metal;rock;techno,none,other,positive,,,"other = ""Music has soul""; mostly a resilience claim."
+c_nmfvwws,0,,,,,,,
+c_nmfsu6o,1,,none,authenticity,neutral,,,"""its underground music"" as a description of techno; no genre named in the unit."
+c_nmftpf1,1,,none,authenticity,positive,,,"Borderline: good music ""bubbling under at smaller events""."
+c_nmh60yp,0,,,,,,,
+c_nmfycuh,0,,,,,,,
+c_nmfskk7,1,,none,authenticity,positive,,,Borderline: vinyl mixing and no pre-recorded sets alongside door-policy items.
+c_nmft02w,0,,,,,,,Amsterdam event quality; nothing about the music.
+c_nmg2dsb,0,,,,,,,
+c_nmfrqx9,1,techno trance,none,history,neutral,,,"""2000's techno trance"" as used."
+c_nmfyboo,1,,none,history;authenticity,positive,,,"""roots of the underground DIY aesthetics of electronic music""."
+c_nmi01wl,0,,,,,,,Door policy in Berlin/Berghain.
+c_nmg5bw0,0,,,,,,,
+p_1r40o07,1,techno,none,tempo;mood;function,mixed,,,"""modern 140ish techno"", burnt out on ""relenting stuff"", wants emotion over ""pounding the dance floor""."
+c_o58agas,1,,none,reference;history,positive,,Speedy J,
+c_o58s5sb,1,,none,tempo;sound;mood;function;reference,positive,,Dustin Zahn,"Snax is a party (link suggests Berghain, not coded from URL)."
+c_o58apmq,1,,none,reference,positive,,D. Dan,Link only; artist taken from the URL (RA 994).
+c_o58eint,1,techno;amapiano,exclude,mood;reference,positive,,Phil Berg;Lobster;Kosta Titch,"""i know its not techno but amapiano"". Stance coded for amapiano. BRET not coded."
+c_o5afps8,1,,none,reference,positive,,ANNĒ;SHDW,
+c_o58f2hj,1,,none,reference,positive,ibiza;spain;amnesia,Richie Hawtin;Oscar Mulero,"Places are set locations, not a defined sound. Reaktor read as an event."
+c_o59ok1w,1,,none,mood;rhythm;function,positive,openground,Rene Wise,"""so deep and yet so groovy and driving""."
+c_o58fp9o,1,techno,none,mood,positive,,,"Looking for ""chill music"" that gives ""the same techno itch""."
+c_o58kw5n,1,,none,reference,positive,,DVS1;Oscar Mulero,
+c_o593aet,1,melodic techno,include,mood;function;reference,positive,,Mathame;Sonique,"""it's more melodic techno"" hedges that the set is melodic rather than the techno OP asked for; include vs contested unclear."
+c_o59lirk,1,,none,reference,positive,,Luigi Tozzi,
+c_o5c1cfo,1,techno;hypnotic;psychedelic,none,mood;tempo;rhythm;reference,positive,,Marie Pravda,"""psychedelic territory"" as used. MONUMENT is a label/series."
+c_o5ethie,1,,none,reference,positive,,Colin Benders,"HATE Podcast is a series, not an artist."
+c_o58gt22,0,,,,,,,Listening advice about amapiano in a club.
+c_o59sjsy,1,,none,reference,positive,,Dave C,"""Dave C"" probably Dave Clarke (Sonar 2007) but not certain; kept as written."
