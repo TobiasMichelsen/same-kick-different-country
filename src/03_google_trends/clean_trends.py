@@ -1,23 +1,3 @@
-"""
-Clean the Google Trends exports for the topic "Techno" in Denmark, Germany and the UK.
-
-Input : data/raw/google_trends/<folder>/time_series_<CC>.csv
-                                       /by_region_<CC>.csv
-                                       /top-searches_queries_<CC>.csv
-                                       /rising-searches_queries_<CC>.csv
-Output: data/processed/trends_weekly.csv    one row per week and country
-        data/processed/trends_regions.csv   one row per region
-        data/processed/trends_queries.csv   one row per related query, per list (top/rising) and country
-
-Usage (from the repo root):
-    python src/03_google_trends/clean_trends.py
-
-The raw files are never changed. Values are Google's 0-100 index, scaled within each file
-(100 = the top week, region or query in that country), so they compare shapes, not volumes.
-After a re-export, rerun this script and read the warnings: the theme rules below were written
-after reading the current 131 queries and may need new keywords.
-"""
-
 import re
 from pathlib import Path
 
@@ -28,8 +8,8 @@ ROOT = Path(__file__).resolve().parents[2]
 RAW_DIR = ROOT / "data" / "raw" / "google_trends"
 OUT_DIR = ROOT / "data" / "processed"
 
-COUNTRIES = {"DK": "denmark", "DE": "germany", "UK": "uk"}   # code -> raw folder
-LISTS = ["top", "rising"]                                    # top first: notebooks keep the first copy of a query
+COUNTRIES = {"DK": "denmark", "DE": "germany", "UK": "uk"}   
+LISTS = ["top", "rising"]                                    
 
 # ---------------------------------------------------------------- query rules
 
@@ -51,7 +31,7 @@ THEMES = [
 ]
 
 # Subgenre names found in the query lists, and the Discogs styles they were matched to by hand.
-# An empty list = no Discogs style (Discogs doesn't use the name, or it is a place or decade).
+# An empty list = no Discogs style
 SUBGENRES = {
     "hard techno": ["Hard Techno"],
     "melodic techno": [],
@@ -66,7 +46,7 @@ SUBGENRES = {
     "peak time": [],
     "jazzy techno": [],
     "hardcore techno": ["Hardcore"],
-    "techno house": ["Tech House"],    # closest style; could also be people searching both
+    "techno house": ["Tech House"],   
     "90er techno": [],
 }
 
