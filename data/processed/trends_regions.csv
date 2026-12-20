@@ -1,0 +1,26 @@
+country,region,interest
+DK,Capital Region of Denmark,100
+DK,Region Zealand,81
+DK,Region Syddanmark,74
+DK,North Denmark Region,71
+DK,Central Denmark Region,61
+DE,Berlin,100
+DE,Hesse,92
+DE,Saxony,75
+DE,Brandenburg,73
+DE,North Rhine-Westphalia,70
+DE,Rhineland-Palatinate,69
+DE,Saarland,69
+DE,Mecklenburg-Vorpommern,63
+DE,Baden-Württemberg,61
+DE,Bavaria,61
+DE,Hamburg,61
+DE,Saxony-Anhalt,60
+DE,Thuringia,58
+DE,Bremen,55
+DE,Schleswig-Holstein,55
+DE,Lower Saxony,52
+UK,Scotland,100
+UK,England,94
+UK,Northern Ireland,78
+UK,Wales,72
