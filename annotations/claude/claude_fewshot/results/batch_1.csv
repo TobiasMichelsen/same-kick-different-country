@@ -1,0 +1,79 @@
+unit_id,genre_relevant,genre_labels,boundary,criteria,stance,places,artists,notes
+p_1u02b6y,1,dubstep;brostep;techno;eurodance;hard techno;edm;psytechno;psytrance;bochka;bouncy techno;storytelling techno;speedcore,exclude,tempo;sound;mood;history;authenticity,negative,,Mala;Coki;Skream;Benga;Burial;Skrillex;Flux Pavilion;Datsik;Excision;Charlotte de Witte;Enrico Sangiuliano;Space92;Jacidorex;I Hate Models;Britney Spears;Daddy Yankee,"Excludes current 'hard techno' as 'Hard EDM'; psytechno = psytrance rebranded. Coky -> Coki; Sonny Moore -> Skrillex. Unnamed 'unicorn mask' DJ not coded."
+c_oqf1az5,1,eurodance;trance;techno,exclude,history,neutral,,,Says early-2000s eurodance was trance-based rather than techno-based.
+c_oqfevqo,1,,none,tempo;authenticity,negative,uk,Slipknot;Green Day;Oasis,"Unsure about 1: music content is thin ('harder and faster', Tomorrowland 'Disney'). Most of the unit is about influencer culture."
+c_oqf149z,0,,,,,,Skrillex,Only a video title.
+c_oqfe3ay,0,,,,,,Vengaboys,Identifies the eurodance referent; could arguably be 1.
+c_oqf1ia1,1,acid,none,authenticity,positive,,,
+c_oqfjipq,1,,none,authenticity,positive,,,Commercial vs underground; no genre named.
+c_oqf10dd,0,,,,,,,
+c_oqf4ww3,0,,,,,,Burial,Corrects the album title only.
+c_oqf0ds5,0,,,,,,,
+c_oqf6fh2,1,dubstep,none,history,positive,,,Borderline: judges an album's influence; Untrue is an album and is not coded as an artist.
+c_oqf6u30,0,,,,,,James Blake,Praises a YouTuber's videos about dubstep history.
+c_oqf88w9,0,,,,,,,
+c_oqgoix0,1,techno,none,authenticity,positive,,,'Real techno' vs 'the other shit' could be read as an implicit exclude.
+c_oqgp048,0,,,,,,,Evaluative but says nothing specific about the music without the parent.
+c_oqfi65p,0,,,,,,,
+p_1x6pyq0,1,trance;dark ambient;techno,exclude,sound;mood;function,positive,,DVS1;Denise Rabe,"Excludes 'psychedelic' from trance. Positive toward psychedelic techno, strongly negative toward trance ('god I fucking hate trance')."
+c_pgxh161,0,,,,,,Mary Yuzovskaya;Rrose;Wata Igarashi;Dasha Rush,Bare list of names.
+c_pgxh4ws,0,,,,,,Rrose;Polygonia;Sandwell District;Quelza;Wata Igarashi;DJ Nobu;Kangding Ray,Hypnus Records is a label and is not coded.
+c_pgy468z,1,,none,mood,positive,,,"Author is likely Matrixxman (named in the parent), describing their own style as psychedelic ('mindfuck music')."
+c_pgxjkrh,0,,,,,,Donato Dozzy;Mike Parker;Rrose;Wata Igarashi;Claudio PRC;Anthony Linell;Polygonia;Garçon;Neel,Bare list of names.
+c_pgxg8od,0,,,,,,Feral;Polygonia;Psyk;Luigi Tozzi;Biocyem,Bare list of names.
+c_pgxllfp,0,,,,,,Marius Bo;Sunju Hargun;Human Space Machine;Laura BCR;Efdemin;Marco Shuttle;DJ Maria;Garçon;Kohra;Midnight Traffic;D-leria,Bare list of names.
+c_pgy4or4,1,acid;psychedelic techno,include,mood;authenticity,positive,,,Interdimensional Transmissions is a label/party and is not coded; '(real) psychedelic techno'.
+c_pgzeybs,0,,,,,,Rrose,Stroboscopic Artefacts is a label and is not coded.
+c_pgyorkh,0,,,,,,Wata Igarashi,Praises the artist's talent rather than the music.
+c_pgxj2to,1,psytrance;psy-techno;hypnotic,include,other,mixed,,,"Criterion 'other' = terminology/naming. Prefers 'hypnotic techno'; 'psy-techno' label 'sucks'. Boundary uncertain (include vs exclude)."
+c_pgxiye5,0,,,,,,Voices From The Lake;Donato Dozzy;Neel;Daniel[i];Pure Immanence,Pure Immanence could be a mix series rather than an artist.
+c_pgxlxpe,1,psy-techno,exclude,authenticity;reference,mixed,,Indira Paganotto,Term 'hijacked' by Indira Paganotto's music.
+c_pgxq0h7,1,techno,include,authenticity,positive,,,'just techno in its purest form'
+p_1qwf6i6,1,hardcore;gabber house;techno;ebm;industrial;punk,include,tempo;history,positive,europe,The Gabber Elders,"Mainly about age. Includes hardcore techno = 'gabber house'; '280 bpm'. The Gabber Elders is the author's DJ group."
+c_o3olkbc,0,,,,,,,
+c_o3ontz3,0,,,,,,,
+c_o3onm08,1,rock;happy hardcore;house;trance,none,tempo,positive,,,"Borderline: personal story; coded 1 following the dub techno story example. 'music tastes have slowed down'."
+c_o3ol3k1,0,,,,,,,
+c_o3oomnf,0,,,,,,,
+c_o3ok6vj,0,,,,,,,
+c_o3ol101,0,,,,,,,
+c_o3one63,0,,,,,,,
+c_o3ot8az,0,,,,,,,
+c_o3p4fsn,0,,,,,,,
+c_o3opa6b,0,,,,,,,
+c_o3otsmk,0,,,,,,,
+c_o3pbmp1,0,,,,,,,
+c_o3pijq7,0,,,,,,,
+c_o3owqdg,0,,,,,,,
+p_1rzc5no,1,techno;house;peak time,none,authenticity;function;place,mixed,toronto;berlin;tbilisi;amsterdam;warsaw;paris;europe;paradox;format;berghain;bassiani;kalt;coda,,"Negative about the Toronto scene ('commercial slop', 'peak time mentality'), positive about European clubs and marathon parties."
+c_obkx8de,0,,,,,,,
+c_obkye1n,0,,,,,,,
+c_obkwks7,0,,,,,,,
+c_obkwzx4,0,,,,,,,
+c_obm6cmp,0,,,,,,,Implies Detroit's place in techno history; borderline.
+c_obkxdw9,0,,,,,,,
+c_obl3x9b,0,,,,,,,
+c_obkwp8p,0,,,,,,,
+c_obky2au,0,,,,,,,
+c_obkzp50,0,,,,,,,
+c_obl2ap9,0,,,,,,,
+c_obld8er,0,,,,,,,
+c_obky8ax,0,,,,,,FUKHOUSE,"FUKHOUSE are 'promoters/DJs', so coded as a collective (uncertain). TRANSCENDANCE is a promotion group and is not coded."
+c_obkzz8y,0,,,,,,,
+c_obmfqs8,0,,,,,,,
+p_1uo6hux,1,techno,none,sound,neutral,,Richie Hawtin;Dubfire;Colin Benders,"Defines live techno by its tools (modular, drum machines, synths). 'Richie Hawtins' -> Richie Hawtin."
+c_ovplimw,0,,,,,,Surgeon,
+c_ovpms46,0,,,,,,Blawan,
+c_ovpnf05,0,,,,,,Speedy J,STOOR is a party and is not coded.
+c_ovpr0ns,0,,,,,,Stef Mendesidis,
+c_ovpnztr,0,,,,,,Barker;Norbak,
+c_ovpphkt,0,,,,,,Headless Horseman,
+c_ovppprr,0,,,,,,K!nk,
+c_ovpsmr8,0,,,,,,Dasha Rush;Stanislav Tolkachev;Luke Slater;Rødhåd;UFO95;Fadi Mohem;Ignez;Polygonia;Philippa Pacho,Planetary Assault Systems -> Luke Slater; WSNWG is a label/party and is not coded.
+c_ovpzsfa,0,,,,,,Karenn,
+c_ovppdlo,0,,,,,,Shawn Rudiman,
+c_ovpwbxg,0,,,,,,Karenn;Blawan,Voam is a label and is not coded.
+c_ovppax3,1,industrial techno,include,,positive,,Ansome,Classifies the set as industrial techno; include vs none is uncertain.
+c_ovpnbdt,0,,,,,,Terrence Dixon;Polygonia;Aleksi Perälä;Zenker Brothers,
+c_ovq19q7,0,,,,,,Kangding Ray,
+c_ovqji19,0,,,,,,UFO95,

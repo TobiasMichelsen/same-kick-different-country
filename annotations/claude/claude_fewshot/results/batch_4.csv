@@ -1,0 +1,81 @@
+unit_id,genre_relevant,genre_labels,boundary,criteria,stance,places,artists,notes
+p_1p69xdu,0,,,,,,,"Title only; the post is probably an image of The Prodigy album 'Music for the Jilted Generation'."
+c_nqoryym,1,,none,,positive,,,Judges a track and the album.
+c_nqp0bxh,0,,,,,,Liam Howlett,Praises the artist's talent; borderline.
+c_nqpd6lk,1,hardcore;techno;metal;punk,none,history,positive,,,
+c_nqou4o2,1,,none,,positive,,,Judges the album; borderline.
+c_nqorzo3,1,electronic music,none,sound;history;reference,positive,,The Chemical Brothers,
+c_nqpf4w0,0,,,,,,,
+c_nqoslnp,1,,none,,positive,,,Album preference; borderline.
+c_nqotim1,0,,,,,,,
+c_nqrus9t,0,,,,,,The Prodigy,Personal discovery story.
+c_nqotj10,1,punk;rock;grunge;electronic dance music,none,sound;history,positive,,The Prodigy;The Chemical Brothers;UK Apachi;Daft Punk,"'raw energy' made with drum machines and synths. 'UK Apache' -> UK Apachi."
+c_nqovyb7,1,hiphop;electronic music,none,sound,positive,,The Chemical Brothers;Orbital,Personal story; sampling. Borderline 1.
+c_nqpdsqx,1,,none,,positive,,,'the true classic'
+c_nqosxvu,0,,,,,,,
+c_nqoxscg,1,breaks,include,,positive,,,Classifies the album as breakbeat; could be read as an implicit exclusion from techno.
+c_nqs7d3t,1,,none,,positive,,,Album preference; borderline.
+p_1rp70mz,0,,,,,,Jeff Mills,
+c_o9izxc8,0,,,,,,Jeff Mills,'The Wizard' -> Jeff Mills.
+c_o9j0ka8,0,,,,,,,
+c_o9ixe8r,0,,,,,,Moodymann,'Metropolis Metropolis' is a Jeff Mills project; he is only 'him' here.
+c_o9j8p9n,0,,,,,,Moodymann;Marcellus Pittman,
+c_o9j54em,0,,,,,,,
+c_o9j16d4,0,,,,,,Moodymann;Jeff Mills;Developer,
+c_o9kco3o,0,,,,,,,
+c_o9ixyis,0,,,,,,,
+c_o9jbu4y,0,,,,,,,
+c_o9kp8nu,0,,,,,,,
+c_o9lkxke,0,,,,,,,
+c_o9msrz2,0,,,,,,,
+c_o9o169m,0,,,,,,,About fashion and brands.
+c_o9jdwwk,0,,,,,,,
+c_o9jh070,0,,,,,,,
+p_1rusj5j,0,,,,,,Jeff Mills;Joey Beltram,Event report; nothing said about the music itself.
+c_oanlub6,0,,,,,,,
+c_oanmbrl,0,,,,,,,About the venue's sound system.
+c_oao1iaq,0,,,,,,Jeff Mills,
+c_oanoxmn,0,,,,,,,
+c_oanpwyo,0,,,,,,,
+c_oanm4rg,0,,,,,,,
+c_oantzwy,0,,,,,,,
+c_oanu4ki,0,,,,,,Jeff Mills,
+c_oapp8is,1,hypnotic techno,none,rhythm;mood,positive,,Fadi Mohem,'intersection between hypnotic techno and genuine groove'
+c_oanqul7,0,,,,,,,About the sound system (line arrays); borderline.
+c_oao3pnp,1,,none,sound;function,positive,,,Subtle transitions; festival sets differ from club sets.
+c_oaobuxh,0,,,,,,,
+c_oaolw48,0,,,,,,,
+c_oaqyxro,0,,,,,,Ken;Devilfish;Jeff Mills;Joey Beltram,'Ken' has no surname; identity uncertain.
+c_oasmkwf,0,,,,,,,
+p_1qy0bkq,1,acid;techno;edm,exclude,sound;authenticity;function,negative,roundhouse,KI/KI,"Implicit exclude: expected an acid/techno set, got a 'TikTok pop concert' with EDM drops."
+c_o40k7hh,0,,,,,,,
+c_o40chqw,1,trance;acid;acid trance,include,,positive,,KI/KI,Places her in trance; implicitly not techno.
+c_o40lee6,1,techno,none,function;authenticity,neutral,,,
+c_o40apir,1,tiktok techno;trance;hard techno;edm;techno,none,sound;authenticity;reference;other,negative,,KI/KI;Amelie Lens,"Explicitly does not say 'not real techno', only 'not good techno'. 'other' = creativity, flow, storytelling."
+c_o40i4xd,1,acid trance,include,reference,neutral,,KI/KI,
+c_o40du1w,0,,,,,,,
+c_o40g0ni,1,techno,exclude,reference,negative,,KI/KI,
+c_o40f912,1,,none,authenticity,negative,,KI/KI,'get that bag' implies selling out.
+c_o40g07c,0,,,,,,,
+c_o40uwtx,1,trance,include,,neutral,,,KI/KI is implied ('She').
+c_o40xv85,1,trance,include,,neutral,,,KI/KI is implied ('She').
+c_o40qoca,1,tiktok techno,include,authenticity,negative,,KI/KI,
+c_o40fitw,0,,,,,,Amelie Lens,
+c_o40flx1,0,,,,,,,
+c_o41wuxl,1,techno,exclude,,neutral,,KI/KI,Implies KI/KI is not techno.
+p_1tjff5r,0,,,,,,Harvey McKay;Roman Weber,
+c_on1nd0f,0,,,,,,Phillip Jung;M.A.N.D.Y.,Get Physical is a label and is not coded.
+c_on0yxcd,0,,,,,,,
+c_on28v0d,0,,,,,,,
+c_on0yk54,0,,,,,,,
+c_on1ahx8,0,,,,,,,
+c_on1sqra,0,,,,,,Harvey McKay,
+c_on18s1z,0,,,,,,,
+c_on0zhsz,0,,,,,,,
+c_on0zq46,0,,,,,,,
+c_on1ozhs,0,,,,,,Harvey McKay,
+c_on159wd,0,,,,,,,
+c_on1pedg,0,,,,,,Harvey McKay,'Harv' -> Harvey McKay.
+c_on1sy7u,0,,,,,,,
+c_on1b9zm,0,,,,,,,
+c_on0zft7,0,,,,,,,

@@ -1,0 +1,81 @@
+unit_id,genre_relevant,genre_labels,boundary,criteria,stance,places,artists,notes
+p_1q0njcx,1,minimal;hardgroove;hypnotic;peak time;melodic;deep tech,exclude,rhythm;mood;function;authenticity,positive,,,"Minimal tag 'hijacked by deep tech pop music'. Positive toward weird/hypnotic minimal, negative toward peak time and 'cheesy melodic'."
+c_nwzdobl,0,,,,,,,
+c_nwzf2f8,0,,,,,,,
+c_nwzfepk,0,,,,,,,Link only (Tresor x Herrensauna).
+c_nwzg3bb,1,minimal;hypnotic,none,function;reference,positive,,Luigi Tozzi;PSEUDO500,Hypnus is a label; The Memoir is likely a mix series. Neither is coded.
+c_nwzhx4x,1,minimal,none,tempo,positive,,,'return of minimal but at 140+'
+c_nwzeerw,0,,,,,,,
+c_nwzgtvw,0,,,,,,,
+c_nwzi0zp,0,,,,,,Chris Liebing,
+c_nwzj3ow,1,minimal,none,mood;function,neutral,,,Chris Liebing is implied ('he').
+c_nwzm9sh,0,,,,,,,
+c_nwzolwf,0,,,,,,Amotik;Lewis Fautzi,
+c_nx07vnp,0,,,,,,,
+c_nx1s5iw,0,,,,,,,
+c_nwzfzdx,0,,,,,,,
+c_nwzhoez,1,,none,mood;place,positive,tresor,,The Tresor tag signals a style; 'odd but gold'.
+p_1rhy3jm,1,techno,none,sound,neutral,,,
+c_o81yhcf,0,,,,,,Loefah,
+c_o820flv,1,techno,exclude,,neutral,,Mr. Oizo,'Not techno but...'
+c_o81zi70,0,,,,,,,
+c_o821a7f,1,dubstep,include,,neutral,,Breakage,Classifies the track as dubstep.
+c_o82744z,0,,,,,,LFO,
+c_o825uww,0,,,,,,Madonna,
+c_o827h27,1,ambient techno,none,sound;reference,positive,,Aphex Twin;Biosphere;Voices From The Lake;Dorisburg,Subtle low-frequency detail matters more than loud bass.
+c_o81yt95,0,,,,,,,Track title only.
+c_o84l3f6,1,dubstep,none,sound,positive,,,
+c_o81zzkq,1,,none,sound,positive,,,Borderline: about loudness of the bass.
+c_o825ixq,1,,none,sound,positive,,Ben Klock,'Gravitational Arch of Ten' is an album; its artist is not named. Praises the mastering.
+c_o81yj1d,1,,none,,positive,,Christian Vogel,'rips pretty hard'
+c_o820iv1,0,,,,,,Julian Jeweil,
+c_o823777,0,,,,,,,
+c_o82hfs3,1,,none,sound;mood;history,positive,,Underworld,
+p_1qulb91,1,techno;minimal,none,sound;rhythm;mood;function,positive,,ORBE,
+c_o3b9i03,0,,,,,,Atari Teenage Riot,Joke.
+c_o3b75p9,1,,none,rhythm;mood;function;history,neutral,,Ateq,ENTER is a party and is not coded.
+c_o3azfdj,1,ambient;minimal,none,rhythm;function,neutral,,,
+c_o3c73lm,0,,,,,,Merzbow,Sarcasm: Merzbow is harsh noise.
+c_o3b2ape,0,,,,,,Danya,
+c_o3b7m1p,0,,,,,,Dave Clarke,
+c_o3be68u,0,,,,,,,
+c_o3bi5m5,0,,,,,,Luigi Tozzi,
+c_o3bi9ts,0,,,,,,The Sabres of Paradise,
+c_o3b54gp,1,,none,function,neutral,,,
+c_o3bc6wl,0,,,,,,T. Raumschmiere,'T Raumschmire' -> T. Raumschmiere.
+c_o3bh33x,1,,none,history;function,positive,,,Borderline: opening with a 1969 track to 'educate the crowd'.
+c_o3crs9b,0,,,,,,Merzbow;Melt-Banana,Sarcasm.
+c_o3d1205,0,,,,,,,
+c_o3e6i3m,1,,none,function;history;place,positive,netherlands,,Borderline: intros in 90s Dutch clubs.
+p_1vloyc5,0,,,,,,Pete Tong,
+c_p33dq00,0,,,,,,Dave Clarke,
+c_p33dh85,0,,,,,,Sunil Sharpe,
+c_p33g1rl,0,,,,,,,
+c_p33fkva,0,,,,,,DJ Hesus Kristus,
+c_p33fzod,0,,,,,,,
+c_p33hlg6,0,,,,,,,
+c_p33qtu8,0,,,,,,,
+c_p33tol0,0,,,,,,,
+c_p34ax9a,0,,,,,,Vincent Neumann,
+c_p3547dc,0,,,,,,,
+c_p378vcc,0,,,,,,,
+c_p3c0d7o,0,,,,,,,
+c_pb308yr,1,ambient;downtempo,none,tempo,neutral,,Anton Banks;Inigo Kennedy;Jay Denham;Hugo Rolan;Cisco Ferreira,"Anton Banks is likely the author (channel name). The Advent -> Cisco Ferreira, as written in the text."
+c_phx9pak,0,,,,,,Dustin Zahn,
+c_p33fwdc,0,,,,,,,
+p_1wnqv1v,0,,,,,,Theorem,Dale Lawrence -> Theorem.
+c_pbh5f1x,0,,,,,,Theorem,Praises releases; borderline. M_nus is a label and is not coded.
+c_pbhns1d,1,dub techno,include,,positive,windsor;detroit,Theorem;Richie Hawtin,"'Fallout' is one of the great dub-techno tracks. 'rich' -> Richie Hawtin. Plus 8 is a label and is not coded."
+c_pbhrgwd,0,,,,,,Derrick May;Richie Hawtin;Theorem,Memory of the event.
+c_pbhzg4x,1,minimal;dub,none,reference,positive,,Swayzak;Stewart Walker;Suteckh,
+c_pbi07ml,0,,,,,,Richie Hawtin;Theorem;Matthew Hawtin;Clark Warner,
+c_pbhzy4o,0,,,,,,Surgeon,Scene history in the Midwest; borderline.
+c_pbi2k3x,0,,,,,,,
+c_pbk29s3,0,,,,,,Theorem,
+c_pbi35b3,0,,,,,,Surgeon,
+c_pbkcg5h,0,,,,,,Derrick May;Richie Hawtin,
+c_pbkcm82,0,,,,,,,
+c_pblc51w,0,,,,,,,
+c_pbo97mn,0,,,,,,Theorem,Minus is a label and is not coded.
+c_pbh2sz2,0,,,,,,,
+c_pbhx023,0,,,,,,Stewart Walker,

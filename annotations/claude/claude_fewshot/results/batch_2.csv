@@ -1,0 +1,81 @@
+unit_id,genre_relevant,genre_labels,boundary,criteria,stance,places,artists,notes
+p_1uc40ep,1,techno;hypnotic;minimal,none,sound;reference,mixed,,Richie Hawtin;Chris Liebing;Dubfire;Ty Bolando,"Also uses 'raw deep hypnotic' as a style term. Doubts whether Dubfire fits 'the style'; could be read as contested. Ty Bolando may be a YouTuber rather than an artist."
+c_ot1gjf0,0,,,,,,Marc Houle;Troy Pierce;Magda,Recommendation only.
+c_ot1ji0s,1,,none,sound;reference,negative,,Richie Hawtin;Speedy J;Chris Liebing;Luke Slater;Ben Klock;Rene Wise;Rødhåd,"Hybrid setups 'sterilise' tracks; 'over processed delivery'."
+c_ot1y8pq,1,,none,sound,positive,,DJ Bone,Praises raw vinyl sets with 'character'.
+c_ot27fxk,0,,,,,,,"Praises the 2000s Minus label roster; label only, borderline."
+c_ot1muy3,0,,,,,,Mistress Barbara,
+c_ot16tfq,1,,none,history,neutral,,Richie Hawtin,Points to Richie Hawtin's stylistic eras.
+c_ot2wtkf,0,,,,,,Oscar Mulero;Kaan Pirecioglu,
+c_ot1lbbw,1,techno,none,sound,mixed,,Rødhåd;Robert Hood;Richie Hawtin,'silly FX'; filter sweeps.
+c_ot1ilja,0,,,,,,Jeff Mills,Unclear what 'same feeling' refers to.
+c_ot1jigz,0,,,,,,Magda,
+c_ot1nhxl,1,techno,exclude,reference,neutral,,Richie Hawtin,Excludes Magda (named only in the parent) from 'Richie Hawtin style techno'.
+c_ot18fft,1,,none,place,positive,detroit,Magda;Mike Servito,'Detroit queen'; borderline 1.
+c_ot1h1im,1,techno;minimal;hypnotic;hard techno;gabber,exclude,sound;rhythm;history;authenticity,positive,,,"Positive toward 'raw power' techno, negative toward 'hard techno gabber tiktok shite'. Refers to Hawtin as 'he' without naming him."
+c_ot3zo0o,0,,,,,,Ben Sims;Oscar Mulero,
+c_ot143i0,1,,include,reference,neutral,,Magda;Richie Hawtin,Says Magda is close to Hawtin's style.
+p_1r0pgaf,1,techno;reggae;disco,contested,sound;history;place,neutral,chicago;detroit;else,Chlar;Stranger;DJ Sun;Frenk Dublin,ELSE is the venue where the set was heard.
+c_o4k7l90,1,dub;dub techno;ambient dub;downtempo;techno;reggae,include,sound;history;reference,positive,,Richard H Kirk;Bill Laswell;The Orb;Thomas Fehlmann;Global Communication,Dub is in techno's lineage; reggae 'not per se'.
+c_o4kpelj,1,rave;dancehall;reggae;jungle;dnb;trip hop;dub;big beat;ska,none,history;place,neutral,uk,,
+c_o4k8dk9,1,reggae,none,history;place,positive,jamaica;detroit,,Motown is a label and is not coded.
+c_o4k97h1,1,dub techno;dub reggae;dub;steppers;reggae,none,sound;tempo;history,positive,jamaica,King Tubby,Says steppers 'sounds like techno' at 135-145 BPM.
+c_o4l1rfm,1,dub;techno;reggae,none,sound;place;reference;function,positive,jamaica,Basic Channel;Rhythm & Sound;Bandulu,
+c_o4k6kzr,1,,none,history,neutral,,,Origins claim about techno and reggae; borderline 1.
+c_o4kfoh6,0,,,,,,,
+c_o4karrc,1,dance music,none,history,neutral,,,
+c_o4kbnf8,0,,,,,,,Sarcastic jab in an argument; coded as drama.
+c_o4kh8p9,0,,,,,,,
+c_o4ki9nd,0,,,,,,,
+c_o4kneeq,0,,,,,,,Drama; restates an earlier origins claim.
+c_o4lnyjk,0,,,,,,Transglobal Underground;Monkey Mafia,Ninja Tune is a label and is not coded.
+c_o4kg8eq,0,,,,,,,
+c_o4ktpx4,0,,,,,,,
+p_1uyka06,1,techno;hardgroove;hypnotic;drive time,none,authenticity;other,negative,,Speedy J;Dax J;DVS1,Criterion 'other' = industry pressure toward uniform subgenres.
+c_oy0glob,0,,,,,,Speedy J,
+c_oxzzqcx,0,,,,,,,
+c_oy02oa0,1,,none,,neutral,,,'Subgenre is not a bad word'; meta comment about genres.
+c_oy0sw2d,0,,,,,,,
+c_oy0530m,0,,,,,,,
+c_oy0bxje,0,,,,,,,
+c_oy05z4v,0,,,,,,,
+c_oy1mn5r,0,,,,,,,
+c_oy00qj2,1,,none,other,neutral,,,Criterion 'other' = variation within a set.
+c_oy0jdz0,1,techno,none,,positive,rso;berlin,Speedy J,Judges the mixing.
+c_oy2f6e1,0,,,,,,Speedy J,Jochem -> Speedy J.
+c_oy4ft2d,0,,,,,,Speedy J,Jochem -> Speedy J.
+c_oy027uy,0,,,,,,J. Tijn,
+c_oy05no9,0,,,,,,,
+c_oy09zve,1,techno,none,mood,positive,,"Tyler, The Creator",Hypnotic quality is 'largely the point'.
+p_1wvclzk,1,minimal techno,none,sound,neutral,,,Asks for tracks without vocals.
+c_pdatpn4,0,,,,,,Robert Hood,
+c_pdaveyc,0,,,,,,Richie Hawtin,
+c_pdazsc0,0,,,,,,,
+c_pdazejn,1,minimal;hard minimal;soft minimal,include,sound;tempo;rhythm;mood;history;reference,neutral,,Cisco Ferreira;Baby Ford,Defines two types of minimal. The Advent is given as Cisco Ferreira's project.
+c_pdb2tzx,0,,,,,,Matador,
+c_pday01h,0,,,,,,Kollektiv Turmstrasse;Extrawelt;Ricardo Villalobos,
+c_pdaybnj,0,,,,,,Juan Atkins;Moritz von Oswald;Borderland,Recommendation only.
+c_pdbizel,1,minimal,exclude,sound,positive,,Jeff Mills;Marco Carola;Richie Hawtin,Jeff Mills is not minimal; Carola is 'stripped back'.
+c_pddlk3z,1,techno,exclude,sound;authenticity,negative,,,'my gatekeeping definition'; 'sounds like AI generated'.
+c_pdb3i0h,1,minimal;tech house;house;techno,exclude,history,positive,,,Some of the playlist is 'more tech and house than techno'.
+c_pdbveoo,1,minimal,none,history,positive,,Rene Breitbarth;Marc Houle;The Knife;Thomas Schumacher,Elektrochemie -> Thomas Schumacher; Treibstoff is a label and is not coded.
+c_pdby5pi,0,,,,,,,
+c_pdd073s,0,,,,,,Minilogue,
+c_pdbcojz,0,,,,,,Magda;Richie Hawtin;Marc Houle;Ricardo Villalobos,Minus is a label and is not coded.
+c_pdbvd7t,0,,,,,,,
+p_1t1muhj,1,techno,none,rhythm;place;reference,positive,berghain;rso;levenslang;fold,Danny Wabbit;Rene Wise;Glaskin;Mac Declos,"Mostly about the club name, but describes the sound ('groovy', 'Berghain sound'). 'Rene' assumed to be Rene Wise."
+c_ojjks6u,0,,,,,,,
+c_ojjef9j,0,,,,,,,
+c_ojjc6a6,0,,,,,,,Tunnel is a hard trance label and is not coded.
+c_ojjpkjg,0,,,,,,,
+c_ojjgdzi,0,,,,,,,House of God is a party and is not coded.
+c_ojjj9s4,0,,,,,,,
+c_ojjkct5,0,,,,,,,
+c_ojjhknz,0,,,,,,,
+c_ojjql10,0,,,,,,,
+c_ojjtzmo,0,,,,,,,
+c_ojkubbj,0,,,,,,,
+c_ojjl1oo,0,,,,,,,
+c_ojjmdl1,0,,,,,,,
+c_ojmueoe,0,,,,,,,
+c_ojk2bf5,0,,,,,,,
