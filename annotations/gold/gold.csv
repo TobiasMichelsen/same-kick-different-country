@@ -1,0 +1,161 @@
+unit_id,post_id,genre_relevant,boundary,stance,criteria,genre_labels,places,artists,artists_union
+p_1ug8h84,1ug8h84,1,include,mixed,rhythm;sound;mood,techno,,DVS1,DVS1
+c_otxucu7,1ug8h84,0,,,,,,,
+c_otxwukr,1ug8h84,1,none,positive,rhythm;sound;mood,techno,,,
+c_otxxa4g,1ug8h84,1,none,negative,,hard techno,,,
+c_otxx447,1ug8h84,1,exclude,negative,authenticity,edm;hard techno;techno,,,
+c_oty3ko3,1ug8h84,0,,,,,,,
+c_otxzrkh,1ug8h84,1,none,positive,rhythm;mood,techno,,,
+c_otxxrri,1ug8h84,1,none,mixed,,house;techno,,,dsv1;DVS1
+c_otyjcpa,1ug8h84,0,,,,,,,
+c_oty8vbq,1ug8h84,1,none,positive,,,,,
+c_otxwpd9,1ug8h84,0,,,,,,,
+c_otxzeu2,1ug8h84,0,,,,,,,
+c_otysjo4,1ug8h84,1,none,positive,rhythm;sound;mood,techno,,Rrose;Stanislav Tolkachev,Rrose;Stanislav Tolkachev
+c_otxyab7,1ug8h84,0,,,,,,,
+c_oty45sh,1ug8h84,1,none,mixed,rhythm;authenticity,techno,,,
+c_otyl6p6,1ug8h84,1,none,mixed,sound;mood,house,,,
+p_1rib8at,1rib8at,1,none,positive,,house;techno,paris,Charlotte de Witte;Jeff Mills;Juan Atkins;Underground Resistance,Charlotte de Witte;Jeff Mills;Juan Atkins;U. Resistance;Underground Resistance
+c_o86bnyj,1rib8at,0,,,,,,,
+c_o86gvsg,1rib8at,0,,,,,,,
+c_o86yyor,1rib8at,0,,,,,,,
+c_o86oz0e,1rib8at,0,,,,,,,Charlotte de Witte;Jeff Mills;Juan Atkins;Underground Resistance
+c_o86hg70,1rib8at,0,,,,,,,
+c_o86md6k,1rib8at,0,,,,,,,
+c_o87p27v,1rib8at,0,,,,,,,
+c_o871jl6,1rib8at,0,,,,,,,Charlotte de Witte;Jeff Mills
+c_o88stgq,1rib8at,0,,,,,,,
+c_o86zp72,1rib8at,0,,,,,,,
+c_o876lsu,1rib8at,1,none,positive,,,,Architectural;Basic Channel;DJ Rush;Donato Dozzy;Drexciya;Efdemin;Exium;James Ruskin;Jeff Mills;Luke Slater;Mike Banks;Neel;Oscar Mulero;Reeko;Regis;Robert Hood;Speedy J,Architectural;Bas Mooy;Basic Channel;Christian Wünsch;CJ Bolland;DJ Pete;DJ Rush;Donato Dozzy;Drexciya;Efdemin;Exium;Fanon Flowers;Frequency;Function;Head Front Panel;James Ruskin;Jeff Mills;Leo Anibaldi;Luke Slater;Matthew Herbert;Maurizio;Mike Banks;Neel;Oscar Mulero;Radial;Reeko;Regis;Robert Hood;Sandwell District;Sieben;Sleeparchive;Speedy J;Steve Rachmad
+c_o87oosc,1rib8at,0,,,,,,,
+c_o86xhm3,1rib8at,1,none,mixed,authenticity,techno,,Dave Angel;Luke Slater;Oliver Ho,Dave Angel;Luke Slater;Oliver Ho
+c_o86zjzi,1rib8at,1,none,positive,history,,,Dave Angel,Dave Angel
+c_o86e8f7,1rib8at,0,,,,,,,
+p_1uj42hd,1uj42hd,1,contested,neutral,history,techno,,,
+c_ounjsz4,1uj42hd,1,include,neutral,,techno,,,
+c_ounjj4c,1uj42hd,0,,,,,,,
+c_ounkk9o,1uj42hd,0,,,,,,,
+c_ounkgvd,1uj42hd,1,include,neutral,history,punk;techno,,,
+c_ounw1w8,1uj42hd,0,,,,,,,
+c_ounkzd6,1uj42hd,1,include,positive,,industrial techno,,,
+c_ount83y,1uj42hd,0,,,,,,,
+c_ouprm1w,1uj42hd,1,contested,neutral,history;authenticity,detroit techno;techno,belgium;detroit;germany,,
+c_ounz12z,1uj42hd,0,,,,,,,
+c_ouoc84e,1uj42hd,0,,,,,,,
+c_ouodtlh,1uj42hd,0,,,,,,,
+c_ounrdtd,1uj42hd,0,,,,,,,Jeff Mills
+c_ouo2rz6,1uj42hd,1,none,neutral,,schranz,,,
+c_ouo8dz1,1uj42hd,1,exclude,neutral,,industrial,,,
+c_ouporqf,1uj42hd,1,include,neutral,,,,,Kraftwerk;Parliament
+p_1qkkld3,1qkkld3,1,none,positive,sound,abstract techno;hard techno;house;melodic techno;tech house;techno,,Ben Klock,Ben Klock;Kygo
+c_o17jlur,1qkkld3,0,,,,,,,Basement;Daft Punk;Jaxx;The Prodigy;Underworld
+c_o180fwu,1qkkld3,0,,,,,,Len Faki,Len Faki
+c_o17ihoa,1qkkld3,1,none,positive,,,belgium,B12;CJ Bolland;Drexciya;Nuron;Stasis;Terrace;Underground Resistance,B12;CJ Bolland;Drexciya;Nuron;Stasis;Terrace;Underground Resistance
+c_o17kwku,1qkkld3,0,,,,,,,Ed Banger;Justice
+c_o17list,1qkkld3,1,none,neutral,,,,Billy Nasty;Dave Clarke;Jeff Mills,Billy Nasty;Dave Clarke;Jeff Mills;Steve Rachmad
+c_o17k94a,1qkkld3,1,none,positive,,dub techno,,Underworld,Underworld
+c_o17mh88,1qkkld3,0,,,,,,Adam Beyer;Carl Cox;Darren Emerson;Dave Clarke;Jeff Mills;Regis;Surgeon;Umek;underworld,Adam Beyer;Carl Cox;Darren Emerson;Dave Clarke;Jeff Mills;Orbital;Regis;Surgeon;The Prodigy;Umek;underworld
+c_o19e904,1qkkld3,0,,,,,,,Moby
+c_o17zotl,1qkkld3,1,none,positive,,,,Ricardo Villalobos,Krafwerk;Ricardo Villalobos
+c_o18zn4a,1qkkld3,0,,,,,,,
+c_o193qan,1qkkld3,1,none,positive,mood,house,,,
+c_o17i8l6,1qkkld3,1,include,neutral,history,techno,,Atomic Babies;Jones & Stephenson;Yves Deruyter,Atomic Babies;Jones & Stephenson;Yves Deruyter
+c_o17lnrh,1qkkld3,1,include,neutral,,electronica;house;techno,,Joachim Pastor;Laurent Garnier;Maceo Plex;N'to;Oliver Heldens;solomun;Tale Of Us;Worakls,Joachim Pastor;Laurent Garnier;Maceo Plex;N'to;Oliver Heldens;solomun;Solumun;Tale Of Us;Worakls
+c_o17ly52,1qkkld3,1,none,neutral,,hard techno;schranz;techno;tiktok techno,,,
+c_o17nagf,1qkkld3,0,,,,,,,
+p_1reeb79,1reeb79,0,,,,,,,Amelie Lens
+c_o7bvml7,1reeb79,0,,,,,,,
+c_o7bwh15,1reeb79,0,,,,,,,
+c_o7c0tvf,1reeb79,0,,,,,,,
+c_o7c0fev,1reeb79,0,,,,,,,
+c_o7d26bk,1reeb79,0,,,,,,,
+c_o7c18cb,1reeb79,0,,,,,,,
+c_o7drjqh,1reeb79,0,,,,,,,Rebekah
+c_o7bzjd0,1reeb79,0,,,,,,,
+c_o7c9f0j,1reeb79,0,,,,,,,Amelie Lens
+c_o7c2ut8,1reeb79,0,,,,,,,
+c_o7bz3d7,1reeb79,0,,,,,,,Odymel
+c_o7c2elc,1reeb79,0,,,,,,,
+c_o7bvnt2,1reeb79,0,,,,,,,
+c_o7byklo,1reeb79,0,,,,,,,
+c_o7bxwkd,1reeb79,0,,,,,,,
+p_1u3pih7,1u3pih7,0,,,,,,,
+c_or76bvt,1u3pih7,0,,,,,,,
+c_or7cib2,1u3pih7,0,,,,,,,
+c_or79lsu,1u3pih7,0,,,,,,,
+c_or70my6,1u3pih7,0,,,,,,,
+c_or70o0l,1u3pih7,0,,,,,,,
+c_or7w8ny,1u3pih7,0,,,,,,,
+c_or6y02v,1u3pih7,0,,,,,,,
+c_or6yl2w,1u3pih7,0,,,,,,,
+c_or74nm7,1u3pih7,0,,,,,,,
+c_or71ydb,1u3pih7,0,,,,,,,
+c_or6yvsl,1u3pih7,0,,,,,,,
+c_or7ae13,1u3pih7,0,,,,,,,
+c_or8c9xy,1u3pih7,0,,,,,,,
+c_or9t888,1u3pih7,0,,,,,,,
+c_or70yuk,1u3pih7,0,,,,,,,
+p_1u0eu2j,1u0eu2j,1,none,positive,function,disco;house;melodic,,Danny Tenaglia;John Digweed,Cubicolor;Danny Tenaglia;Eric Prydz;John Digweed;Radiohead;Rinzen;Tiesto
+c_oqhomxm,1u0eu2j,0,,,,,,,Blawan;Burial;Disclousure;Dubfire;DVS1;Edward Macfarlane;Feral;Four tet;Jon Hopkins;Joris Voorn;Joseph Capriati;Josh Wink;juno(de);Kollektiv Turmstrasse;Leon Vynehall;pan-pot;Rene Wise;solomun;Stephan Bodzin;Truncate
+c_oqhnrhp,1u0eu2j,0,,,,,,,
+c_oqhx2k4,1u0eu2j,1,none,neutral,,,,,
+c_oqjl92a,1u0eu2j,0,,,,,,,
+c_oqhvuo5,1u0eu2j,0,,,,,,,
+c_oqhvf2y,1u0eu2j,1,none,positive,,,,,
+c_oqhmqaq,1u0eu2j,0,,,,,,,
+c_oqhmz5o,1u0eu2j,0,,,,,,,
+c_oqholwa,1u0eu2j,0,,,,,,,
+c_oqi0z0j,1u0eu2j,0,,,,,,,
+c_oqient2,1u0eu2j,0,,,,,,,
+c_oqhode2,1u0eu2j,0,,,,,,,
+c_oqi1f0t,1u0eu2j,0,,,,,,,
+c_oqitz8u,1u0eu2j,1,none,positive,,techno,,DVS1;Rene Wise,DVS1;Rene Wise
+c_oqho7r6,1u0eu2j,1,include,neutral,,techno,,,
+p_1x1ky2i,1x1ky2i,0,,,,,,,DVS1
+c_peud2th,1x1ky2i,0,,,,,,,DVS1
+c_peufqbp,1x1ky2i,0,,,,,,DVS1,DVS1
+c_peuf9s7,1x1ky2i,0,,,,,,,D.Dan
+c_peugbz4,1x1ky2i,0,,,,,,,
+c_peufc74,1x1ky2i,1,none,negative,authenticity,techno,,,
+c_peukzyv,1x1ky2i,1,none,mixed,,,europe;uk,Jeff Mills;Kevin Saunderson,Damier;Jeff Mills;Kevin Saunderson
+c_peudpcw,1x1ky2i,0,,,,,,,
+c_peuj2da,1x1ky2i,1,exclude,negative,history,house;techno,us,john summit,john summit
+c_peufzhz,1x1ky2i,0,,,,,,,d.dan
+c_peumi1v,1x1ky2i,0,,,,,,,
+c_peuq6re,1x1ky2i,0,,,,,,,
+c_pezcp41,1x1ky2i,1,none,neutral,,,austin,,
+c_peujgjj,1x1ky2i,1,exclude,mixed,,techno,atlanta;detroit;la;miami;new york,,
+c_peuh084,1x1ky2i,0,,,,,,,
+c_peuhpew,1x1ky2i,0,,,,,,,
+p_1ol6bfb,1ol6bfb,1,contested,negative,authenticity,hard techno;techno,,,
+c_nmft5rs,1ol6bfb,0,,,,,,,
+c_nmfrmw7,1ol6bfb,1,exclude,negative,authenticity,techno,,,
+c_nmgoga6,1ol6bfb,0,,,,,,,
+c_nmfvwws,1ol6bfb,0,,,,,,,
+c_nmfsu6o,1ol6bfb,1,none,neutral,authenticity,,,,
+c_nmftpf1,1ol6bfb,0,,,,,,,
+c_nmh60yp,1ol6bfb,0,,,,,,,
+c_nmfycuh,1ol6bfb,0,,,,,,,
+c_nmfskk7,1ol6bfb,0,,,,,,,
+c_nmft02w,1ol6bfb,0,,,,,,,
+c_nmg2dsb,1ol6bfb,0,,,,,,,
+c_nmfrqx9,1ol6bfb,1,none,neutral,history,,,,
+c_nmfyboo,1ol6bfb,0,,,,,,,
+c_nmi01wl,1ol6bfb,0,,,,,,,
+c_nmg5bw0,1ol6bfb,0,,,,,,,
+p_1r40o07,1r40o07,1,none,mixed,tempo;mood,techno,,,
+c_o58agas,1r40o07,0,,,,,,Speedy J,Speedy J
+c_o58s5sb,1r40o07,1,none,positive,tempo;sound;mood,,,Dustin Zahn,Dustin Zahn
+c_o58apmq,1r40o07,0,,,,,,,D. Dan;d.dan
+c_o58eint,1r40o07,1,exclude,positive,,amapiano,,Lobster;Phil Berg,Kosta Titch;Lobster;Phil Berg
+c_o5afps8,1r40o07,1,none,positive,,,,ANNĒ;SHDW,ANNĒ;SHDW
+c_o58f2hj,1r40o07,0,,,,,,Oscar Mulero;Richie Hawtin,Oscar Mulero;Richie Hawtin
+c_o59ok1w,1r40o07,1,none,positive,rhythm;mood,,openground,Rene Wise,Rene Wise;SHDW
+c_o58fp9o,1r40o07,1,none,positive,,techno,,,
+c_o58kw5n,1r40o07,0,,,,,,DVS1;Oscar Mulero,DVS1;Oscar Mulero
+c_o593aet,1r40o07,1,include,positive,mood,melodic techno,,Mathame,But Mathame;Mathame;Sonique
+c_o59lirk,1r40o07,0,,,,,,Luigi Tozzi,Luigi Tozzi
+c_o5c1cfo,1r40o07,1,none,positive,mood,techno,,,Maria Pravda;Marie Pravda;MNMT
+c_o5ethie,1r40o07,0,,,,,,Colin Benders,Colin Benders
+c_o58gt22,1r40o07,0,,,,,,,
+c_o59sjsy,1r40o07,0,,,,,,,Dave Clarke
