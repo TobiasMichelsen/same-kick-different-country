@@ -7,3 +7,9 @@ data/raw/
 annotations/sheets/*.bak
 annotations/sheets/*.tmp
 .claude/launch.json
+# report drafts live in Overleaf; keep only the script that makes the report figures
+report/*
+!report/figures/
+report/figures/*
+!report/figures/make_figures.py
+report/figures/make_figures.py
