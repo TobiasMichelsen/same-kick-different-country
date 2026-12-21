@@ -38,7 +38,7 @@ Michaela Macejovská · Tobias Michelsen · Ivett Pribula
 │   ├── raw/google_trends/  Google Trends CSV exports (other raw data is not committed)
 │   └── processed/          cleaned datasets used by the notebooks
 ├── notebooks/
-│   ├── discogs/            01–04: check counts, check and clean techno releases, release years
+│   ├── discogs/            01–03 check and clean; 04 release years, 05 re-tagging, 06 national scenes
 │   ├── reddit/             01 explore r/Techno, 02 Reddit vs Discogs
 │   ├── google_trends/      01 explore Trends, 02 Trends vs Discogs
 │   ├── annotation/         inter-annotator agreement and gold labels
@@ -116,7 +116,8 @@ notebooks in `notebooks/discogs/` check and clean them:
 - `01_check_counts` → `data/processed/counts_classified.csv` (every release count with a cleaned
   country, its kind and the release year) and `presentation/discogs/kind_shares_electronic.csv`
 - `03_clean_techno` → `data/processed/techno_clean_2026.parquet` (the dataset used in the
-  analysis; `techno_clean_all.parquet` with every dump is too large to commit)
+  analysis) and `techno_clean_all.parquet` (every dump; too large to commit, so run this notebook
+  first if you need it for `05_retagging_labels`)
 
 ### 2. Reddit (`src/01_scraping`, `src/02_annotation`)
 
@@ -193,9 +194,15 @@ themes) to `data/processed/`.
 ### 4. Analysis
 
 The notebooks read only `data/processed/` (and `hpc/` for the Discogs checks) and save their
-figures in a `figures/` folder next to them:
+figures in a `figures/` folder next to them (`06_national_scenes` saves its two PNGs directly in
+`notebooks/discogs/`):
 
 - `notebooks/discogs/04_release_years` – styles and countries over time
+- `notebooks/discogs/05_retagging_labels` – how much releases were re-tagged across the 19 dumps
+  (2008–2026): which styles were added or removed, and whether those are new Discogs styles or old
+  ones applied again, also by country. Needs `techno_clean_all.parquet` (see above)
+- `notebooks/discogs/06_national_scenes` – how the nine countries' style mixes differ (heatmap)
+  and whether they become more alike over time (distance from the common mix per five-year period)
 - `notebooks/reddit/01_explore_reddit`, `02_reddit_vs_discogs`
 - `notebooks/google_trends/01_explore_trends`, `02_trends_vs_discogs`
 - `notebooks/combined/three_sources` – the three sources per subgenre
