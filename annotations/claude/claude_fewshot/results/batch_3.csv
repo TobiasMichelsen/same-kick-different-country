@@ -1,0 +1,81 @@
+unit_id,genre_relevant,genre_labels,boundary,criteria,stance,places,artists,notes
+p_1q25rzv,0,,,,,,,Title only; the post is probably an image.
+c_nxam5l2,1,electronic music;edm;big room,include,other,negative,,,"'other' = terminology. Equates EDM with Big Room; include vs none is uncertain."
+c_nxb7l8x,1,edm,include,place;authenticity,neutral,america,,Defines EDM as 'American pop dance music'.
+c_nxal4lo,1,edm,none,authenticity,negative,,,'giant LED screens and pre-recorded sets'
+c_nxam2od,0,,,,,,,Only about which label the user says out loud.
+c_nxaoyp3,1,edm,include,reference,neutral,,Martin Garrix;Hardwell;Afrojack,
+c_nxbiokw,1,,none,authenticity,negative,,,EDM is implied from the parent; 'mass produced'.
+c_nxam40d,0,,,,,,,
+c_nxakh9b,1,edm,none,place;other,negative,usa,,Rejects the term EDM.
+c_nxb9bqp,1,house;edm,exclude,other,positive,,,House is not EDM; 'other' = terminology.
+c_nxbp4cx,1,edm,none,place;reference,negative,europe;america,Swedish House Mafia;Martin Garrix,Tomorrowland and Armada are not artists and are not coded.
+c_nxaplti,1,edm,none,place;authenticity,neutral,denmark,,
+c_nxbj1t1,1,house,exclude,authenticity;history,negative,,,Names are in the parent only; 'house DJs who sold out' read as an exclude (uncertain).
+c_nxawu2n,1,edm;electronic music,none,history,neutral,,,
+c_nxb9ldf,0,,,,,,,
+c_nxamaqm,0,,,,,,,
+p_1t47mjq,0,,,,,,Radio Slave,Title only; the post is probably a video or image.
+c_ok29zfr,0,,,,,,,About the scene rather than the music.
+c_ok29uw7,0,,,,,,,
+c_ok2i32w,0,,,,,,,
+c_ok23nyf,0,,,,,,,About scene economics and access; borderline.
+c_ok59adc,0,,,,,,,
+c_ok2oc0s,0,,,,,,,
+c_ok23z3j,1,techno,none,history;authenticity,negative,,,"Scare quotes around 'techno' could be read as an exclude."
+c_ok2bann,0,,,,,,,
+c_ok2m0wb,0,,,,,,,
+c_ok2deh4,1,techno,none,history,mixed,,,
+c_ok26s1l,1,punk rock;heavy metal;house;techno,none,history;authenticity;place;function,mixed,new york;cbgb,,'true believers playing the real music'; criticises stage-facing crowds.
+c_ok2dzrz,0,,,,,,,
+c_ok34a92,0,,,,,,DJ Hyperactive,
+c_ok2q17y,0,,,,,,,
+c_ok22hsx,0,,,,,,,Sarcastic jab at pre-recorded sets.
+p_1u9l3v0,0,,,,,,Jeff Mills,
+c_osjve65,0,,,,,,,
+c_osibby1,0,,,,,,,
+c_osj6gk2,0,,,,,,,
+c_osjait6,0,,,,,,,"'Style' probably means looks rather than music (uncertain). Metalheadz is a label/night and is not coded."
+c_osk54at,0,,,,,,Jeff Mills,'the Wizard' -> Jeff Mills.
+c_osjiq54,0,,,,,,,
+c_osk0m5k,0,,,,,,,Refers to 'The Bells'.
+c_oske5ba,0,,,,,,,About fashion.
+c_osksfja,0,,,,,,,
+c_osl45gx,0,,,,,,,
+c_osjtneo,0,,,,,,,
+c_osk0rq8,0,,,,,,,
+c_osk56mr,0,,,,,,,
+c_oskzymx,0,,,,,,,
+c_osmgh50,0,,,,,,,
+p_1qtwxa3,1,,none,rhythm;mood;function,positive,,DVS1,'Zak' -> DVS1; no peak moments.
+c_o35wlci,0,,,,,,DVS1,
+c_o35z3k2,0,,,,,,,
+c_o35wzx1,1,,none,mood;function,positive,,,
+c_o35wxq4,0,,,,,,DVS1,
+c_o376cq4,0,,,,,,Surgeon,
+c_o36grm9,0,,,,,,Speedy J;DVS1;Richie Hawtin,
+c_o369vmt,0,,,,,,,
+c_o36c99q,0,,,,,,DVS1;Richie Hawtin,"Personal rave story; 'stay pure' to 90s raves is about the scene; borderline."
+c_o36es5a,0,,,,,,DVS1,
+c_o36pitk,0,,,,,,Dave Clarke;Darren Emerson,
+c_o36yguy,0,,,,,,Richie Hawtin,
+c_o377k9j,1,,none,other,positive,,Rødhåd;Oscar Mulero,'other' = storytelling DJ style; borderline 1.
+c_o3cbmvg,0,,,,,,Oscar Mulero,
+c_o36c95n,0,,,,,,Wata Igarashi,
+c_o36l4c8,1,,none,mood,positive,cape town;modular,,
+p_1rf6ent,1,progressive house;deep house;hard techno;techno;edm;schranz;hardstyle,exclude,rhythm;sound;authenticity;function,negative,,Jeff Mills;Blawan;DVS1;Donato Dozzy;Surgeon;Helena Hauff;Freddy K;Alphaville,"Current hard techno 'cannot ever be called techno', 'EDM with a kick drum'."
+c_o7htpwz,1,edm,none,authenticity,negative,,,'EDM virus'
+c_o7hoxzl,0,,,,,,,
+c_o7howwr,0,,,,,,,Only a link title.
+c_o7hshrv,1,techno,none,authenticity,mixed,germany,,
+c_o7huw40,0,,,,,,,
+c_o7hp16v,1,uplifting melodic trance,none,mood,positive,,,
+c_o7hpfay,1,trance,none,,positive,,Paul van Dyk,"Venue 'Here' is not coded as a place."
+c_o7hzqz4,0,,,,,,,
+c_o7hz5yh,0,,,,,,,
+c_o7hxclx,1,,none,sound;mood;authenticity,negative,,,
+c_o7hvxdx,1,,none,authenticity,negative,,,Borderline: mostly about the crowd.
+c_o7j2iqm,1,dubstep,none,authenticity;place,negative,america,,
+c_o7hrop1,1,tiktok tekno;jumpstyle,none,history;authenticity,negative,,,
+c_o7hugzb,1,uplifting trance,none,mood,positive,,,Contrasts it with 'super hard music'.
+c_o7igwv1,0,,,,,,,
